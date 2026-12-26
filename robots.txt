@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://963239327.github.io/craftleaf-studio/sitemap.xml
 Sitemap: https://963239327.github.io/redacstep-web/sitemap.xml
+Sitemap: https://963239327.github.io/wa-permit-prep/sitemap.xml
